@@ -29,12 +29,23 @@ fact(0);
 fun length(nil) = 0
   | length(h::t) = 1 + length(t);
 
+length([5,4,3,2,1]);
+length([]);
+length([9, 9]);
+
 fun concat([],L) = L
   | concat(h::t, L) = [h];
+
+concat([5,4,3],[2,1]);
+concat([],[625]);
+concat([625],[]);
 
 (*  | concat(h::t, L) = ;*)
 
 fun f(x,y) = if x = 0 then nil else [y]::[y]::nil;
+f(2,5);
+f(6,3);
+f(0,0);
 
 
 fun sum([],L) = L
