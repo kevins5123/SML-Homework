@@ -1,6 +1,11 @@
-﻿map;
+(*Slides Review*)
+fun gcd(m,n):int = if m=n then n 
+else if m>n then gcd(m-n,n) 
+else gcd(m,n-m);
 
-fun length(L) = if (L=nil) then 0 else 1+length(tl(L));
+gcd(70,140);
+gcd(20,43);
+gcd(60,16);
 
 (*double all*)
 
