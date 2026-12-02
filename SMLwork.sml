@@ -22,6 +22,10 @@ else filter_even(tl(L));
 fun fact(0) = 1
 | fact(n) = n * fact(n-1);
 
+fact(3);
+fact(6);
+fact(0);
+
 fun length(nil) = 0
   | length(h::t) = 1 + length(t);
 
